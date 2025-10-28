@@ -75,22 +75,6 @@ I’ve had the opportunity to work with some amazing teams, driving digital tran
 
 ---
 
-### 📬 **Let’s Connect**
-
-I love collaborating and contributing to exciting projects. Whether you need help building a new product or scaling your existing infrastructure, feel free to reach out!
-
-- Email: [ll8183959@gmail.com](mailto:ll8183959@gmail.com)
-- LinkedIn: [linkedin.com/in/patrick-joyce](https://www.linkedin.com/in/patrick-joyce)
-- Twitter: [@patrickjoyce_dev](https://twitter.com/patrickjoyce_dev)
-
----
-
-### 📊 **GitHub Stats**
-
-![Patrick's GitHub Stats](https://github-readme-stats.vercel.app/api?username=patrickjoyce&show_icons=true&count_private=true&theme=tokyonight)
-
----
-
 ### 🔧 **Tools & Technologies**
 
 Here’s a quick overview of the tools I use regularly:
